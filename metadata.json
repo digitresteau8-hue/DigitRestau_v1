@@ -1,0 +1,22 @@
+{
+  "name": "DigitRestau",
+  "short_name": "DigitRestau",
+  "description": "Commandez vos plats africains préférés à Niamey. Thieboudienne, Yassa, et bien plus, livrés chez vous.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff7ed",
+  "theme_color": "#ea580c",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/WWHPStfL/1759863774896.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.ibb.co/WWHPStfL/1759863774896.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "requestFramePermissions": []
+}
